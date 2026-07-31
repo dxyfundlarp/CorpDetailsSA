@@ -1,0 +1,239 @@
+/* Reset some default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background-color: #fff;
+}
+
+/* ---- NAV ---- */
+nav {
+    background-color: #fff;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+.logo {
+    height: 45px;
+    position: absolute;
+    left: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #ccc;
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        position: static;
+        margin-bottom: 8px;
+    }
+    nav {
+        flex-direction: column;
+    }
+    .hamburger {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+}
+
+/* ---- HERO / H1 ---- */
+h1 {
+    font-weight: 900;
+    background-color: #000;
+    color: #fff;
+    padding: 70px 20px 30px 20px;
+    text-align: center;
+    font-size: 2.6em;
+    letter-spacing: 2px;
+}
+
+.hero-sub {
+    background-color: #000;
+    color: #ddd;
+    text-align: center;
+    padding: 0 20px 50px 20px;
+    font-size: 1em;
+    font-weight: 400;
+}
+
+/* ---- SOCIALS ---- */
+.socials {
+    background-color: #000;
+    text-align: center;
+    padding: 0 20px 40px 20px;
+}
+
+.socials a {
+    color: #fff;
+    font-size: 1.6em;
+    margin: 0 12px;
+    transition: color 0.2s ease;
+}
+
+.socials a:hover {
+    color: #ccc;
+}
+
+.social-icons {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.social-icons a {
+    display: inline-block;
+    font-size: 2em;
+    color: #000;
+    margin: 0 15px;
+    transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.social-icons a:hover {
+    color: #555;
+    transform: scale(1.15);
+}
+
+/* ---- BOOKING BUTTON ---- */
+.book-btn {
+    display: inline-block;
+    background-color: #25D366;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 30px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.book-btn-wrap {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.book-btn:hover {
+    background-color: #1ebe5b;
+}
+
+/* ---- SECTION HEADINGS ---- */
+h2 {
+    font-weight: 700;
+    color: #000;
+    max-width: 700px;
+    margin: 50px auto 20px auto;
+    padding: 0 20px;
+    font-size: 1.6em;
+    text-align: center;
+    letter-spacing: 1px;
+    border: #000 2px solid;
+
+}
+
+h3 {
+    font-weight: 700;
+    color: #000;
+    max-width: 700px;
+    margin: 30px auto 12px auto;
+    padding: 0 20px;
+    font-size: 1.2em;
+    text-align: left;
+}
+
+p {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    padding: 0 20px;
+    text-align: left;
+    color: #222;
+}
+
+p strong {
+    color: #000;
+}
+
+ul {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    padding: 0 20px;
+    list-style-type: none;
+}
+
+li {
+    background-color: #fafafa;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
+}
+
+li:hover {
+    background-color: #f0f0f0;
+}
+
+
+/* ---- REVIEWS SLIDESHOW ---- */
+.reviews-slideshow {
+    max-width: 700px;
+    margin: 20px auto 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* ---- FOOTER ---- */
+footer {
+    background-color: #fff;
+    color: #1a1a1a;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+footer .footer-logo {
+    height: 40px;
+    margin-bottom: 12px;
+    filter: brightness(0) invert(1);
+}
